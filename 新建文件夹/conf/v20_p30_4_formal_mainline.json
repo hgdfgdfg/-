@@ -1,0 +1,364 @@
+{
+  "pool_score_candidates": [
+    "p12_score",
+    "stage2_score",
+    "score",
+    "final_score",
+    "consensus_score",
+    "cross_consensus_score",
+    "cross_safe_score",
+    "retained_vote_score",
+    "retained_votes",
+    "champion_votes",
+    "zscore",
+    "score_z",
+    "rank_score",
+    "vote_score"
+  ],
+  "pool_top_n": 15,
+  "history_days": 460,
+  "recent_split": {
+    "train_folds": [
+      "fold_01",
+      "fold_02",
+      "fold_03",
+      "fold_04",
+      "fold_05",
+      "fold_06",
+      "fold_07",
+      "fold_08",
+      "fold_09",
+      "fold_10",
+      "fold_11",
+      "fold_12",
+      "fold_13",
+      "fold_14",
+      "fold_15",
+      "fold_16"
+    ],
+    "valid_folds": [
+      "fold_17",
+      "fold_18"
+    ],
+    "test_folds": [
+      "fold_19"
+    ]
+  },
+  "rolling_tests": [
+    {
+      "test_fold": "fold_10",
+      "train_folds": [
+        "fold_01",
+        "fold_02",
+        "fold_03",
+        "fold_04",
+        "fold_05",
+        "fold_06"
+      ],
+      "valid_folds": [
+        "fold_07",
+        "fold_08",
+        "fold_09"
+      ]
+    },
+    {
+      "test_fold": "fold_11",
+      "train_folds": [
+        "fold_02",
+        "fold_03",
+        "fold_04",
+        "fold_05",
+        "fold_06",
+        "fold_07"
+      ],
+      "valid_folds": [
+        "fold_08",
+        "fold_09",
+        "fold_10"
+      ]
+    },
+    {
+      "test_fold": "fold_12",
+      "train_folds": [
+        "fold_03",
+        "fold_04",
+        "fold_05",
+        "fold_06",
+        "fold_07",
+        "fold_08"
+      ],
+      "valid_folds": [
+        "fold_09",
+        "fold_10",
+        "fold_11"
+      ]
+    },
+    {
+      "test_fold": "fold_13",
+      "train_folds": [
+        "fold_04",
+        "fold_05",
+        "fold_06",
+        "fold_07",
+        "fold_08",
+        "fold_09"
+      ],
+      "valid_folds": [
+        "fold_10",
+        "fold_11",
+        "fold_12"
+      ]
+    },
+    {
+      "test_fold": "fold_14",
+      "train_folds": [
+        "fold_05",
+        "fold_06",
+        "fold_07",
+        "fold_08",
+        "fold_09",
+        "fold_10"
+      ],
+      "valid_folds": [
+        "fold_11",
+        "fold_12",
+        "fold_13"
+      ]
+    },
+    {
+      "test_fold": "fold_15",
+      "train_folds": [
+        "fold_06",
+        "fold_07",
+        "fold_08",
+        "fold_09",
+        "fold_10",
+        "fold_11"
+      ],
+      "valid_folds": [
+        "fold_12",
+        "fold_13",
+        "fold_14"
+      ]
+    },
+    {
+      "test_fold": "fold_16",
+      "train_folds": [
+        "fold_07",
+        "fold_08",
+        "fold_09",
+        "fold_10",
+        "fold_11",
+        "fold_12"
+      ],
+      "valid_folds": [
+        "fold_13",
+        "fold_14",
+        "fold_15"
+      ]
+    },
+    {
+      "test_fold": "fold_17",
+      "train_folds": [
+        "fold_08",
+        "fold_09",
+        "fold_10",
+        "fold_11",
+        "fold_12",
+        "fold_13"
+      ],
+      "valid_folds": [
+        "fold_14",
+        "fold_15",
+        "fold_16"
+      ]
+    },
+    {
+      "test_fold": "fold_18",
+      "train_folds": [
+        "fold_09",
+        "fold_10",
+        "fold_11",
+        "fold_12",
+        "fold_13",
+        "fold_14"
+      ],
+      "valid_folds": [
+        "fold_15",
+        "fold_16",
+        "fold_17"
+      ]
+    },
+    {
+      "test_fold": "fold_19",
+      "train_folds": [
+        "fold_10",
+        "fold_11",
+        "fold_12",
+        "fold_13",
+        "fold_14",
+        "fold_15"
+      ],
+      "valid_folds": [
+        "fold_16",
+        "fold_17",
+        "fold_18"
+      ]
+    }
+  ],
+  "rule_weight_variants": {
+    "balanced": {
+      "p30_agent_trend_continue": 0.23,
+      "p30_agent_attack_follow": 0.22,
+      "p30_agent_market_emotion": 0.16,
+      "p30_agent_consensus_support": 0.16,
+      "p30_agent_room_quality": 0.1,
+      "p30_agent_risk_exhaust": -0.15,
+      "p30_agent_reversal_risk": -0.08,
+      "p30_agent_crowding_risk": -0.05
+    },
+    "attack_consensus": {
+      "p30_agent_attack_follow": 0.32,
+      "p30_agent_consensus_support": 0.24,
+      "p30_agent_trend_continue": 0.16,
+      "p30_agent_market_emotion": 0.12,
+      "p30_agent_risk_exhaust": -0.1,
+      "p30_agent_reversal_risk": -0.06
+    },
+    "trend_emotion": {
+      "p30_agent_trend_continue": 0.3,
+      "p30_agent_market_emotion": 0.22,
+      "p30_agent_room_quality": 0.18,
+      "p30_agent_consensus_support": 0.14,
+      "p30_agent_risk_exhaust": -0.12,
+      "p30_agent_reversal_risk": -0.08
+    },
+    "defense_quality": {
+      "p30_agent_trend_continue": 0.22,
+      "p30_agent_room_quality": 0.2,
+      "p30_agent_market_emotion": 0.16,
+      "p30_agent_consensus_support": 0.14,
+      "p30_agent_risk_exhaust": -0.22,
+      "p30_agent_reversal_risk": -0.18,
+      "p30_agent_crowding_risk": -0.12
+    },
+    "reflexive_follow": {
+      "p30_agent_consensus_support": 0.28,
+      "p30_agent_attack_follow": 0.24,
+      "p30_agent_market_emotion": 0.18,
+      "p30_agent_trend_continue": 0.14,
+      "p30_agent_crowding_risk": -0.08,
+      "p30_agent_reversal_risk": -0.06
+    },
+    "anti_crowding": {
+      "p30_agent_trend_continue": 0.25,
+      "p30_agent_room_quality": 0.22,
+      "p30_agent_market_emotion": 0.18,
+      "p30_agent_attack_follow": 0.14,
+      "p30_agent_crowding_risk": -0.2,
+      "p30_agent_risk_exhaust": -0.16
+    }
+  },
+  "grid_risk_penalties": [
+    0.03,
+    0.06,
+    0.1,
+    0.15,
+    0.22,
+    0.3
+  ],
+  "selection_policies": [
+    {
+      "name": "top1",
+      "max_rank": 1,
+      "risk_thr": 1.0,
+      "fallback": "top1"
+    },
+    {
+      "name": "risk_veto_top3_cash",
+      "max_rank": 3,
+      "risk_thr": 0.86,
+      "fallback": "cash"
+    },
+    {
+      "name": "risk_veto_top5_cash",
+      "max_rank": 5,
+      "risk_thr": 0.86,
+      "fallback": "cash"
+    },
+    {
+      "name": "risk_veto_top7_cash",
+      "max_rank": 7,
+      "risk_thr": 0.86,
+      "fallback": "cash"
+    },
+    {
+      "name": "risk_veto_top5_loose_cash",
+      "max_rank": 5,
+      "risk_thr": 0.92,
+      "fallback": "cash"
+    },
+    {
+      "name": "emotion_guard_top3_cash",
+      "max_rank": 3,
+      "risk_thr": 0.88,
+      "fallback": "cash"
+    },
+    {
+      "name": "emotion_guard_top5_cash",
+      "max_rank": 5,
+      "risk_thr": 0.9,
+      "fallback": "cash"
+    },
+    {
+      "name": "vote_guard_top5_cash",
+      "max_rank": 5,
+      "risk_thr": 0.88,
+      "fallback": "cash"
+    },
+    {
+      "name": "vote_guard_top7_cash",
+      "max_rank": 7,
+      "risk_thr": 0.9,
+      "fallback": "cash"
+    },
+    {
+      "name": "disagreement_guard_top5_cash",
+      "max_rank": 5,
+      "risk_thr": 0.88,
+      "fallback": "cash"
+    }
+  ],
+  "p11_config_mode": "all_exact_stage2_top15",
+  "exact_stage2_top_n": 15,
+  "config_sort_by": "rows",
+  "config_limit": 0,
+  "ablation_sets": [
+    "mc",
+    "agent",
+    "kline",
+    "agent_mc",
+    "agent_kline_mc",
+    "full"
+  ],
+  "core_model_names": [
+    "ridge_ret",
+    "rf_ret",
+    "extratrees_ret",
+    "histgbr_ret",
+    "logit_oracle",
+    "rf_oracle",
+    "histgb_oracle",
+    "lgbm_ret",
+    "lgbm_oracle"
+  ],
+  "feature_importance_models": [
+    "histgbr_ret",
+    "rf_ret"
+  ],
+  "feature_importance_max_rows": 800,
+  "fallback_reconstruct_from_seed_local": true,
+  "p30_2_note": "strict multi-config ensemble pool: aggregate exact P11 configs at symbol/day, OOF score, vectorized evaluation",
+  "mc_preselect_n": 60,
+  "mc_pool_top_n": 15
+}
