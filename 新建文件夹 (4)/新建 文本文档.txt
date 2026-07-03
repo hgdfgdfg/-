@@ -1,0 +1,1 @@
+python -c "import duckdb; con=duckdb.connect(r'C:\Users\魏儒翌\Desktop\新建文件夹 (4)\data\ashare.duckdb'); print(con.execute(\"select date, count(*) n from stock_daily_mainboard group by date order by date desc limit 10\").fetchdf())"
