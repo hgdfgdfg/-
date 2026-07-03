@@ -1,0 +1,8 @@
+pandas
+numpy
+duckdb
+tqdm
+scikit-learn
+joblib
+pyyaml
+torch
