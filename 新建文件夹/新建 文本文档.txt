@@ -1,9 +1,0 @@
-python run_v20_p30_6_live_pool_three_model_rerank.py ^
-  --p11_out_dir "C:\Users\魏儒翌\Desktop\新建文件夹 (5)\V20_P11_TRUE_TWO_STAGE_SHRINK_RECENT10_EXRIGHT_SAFE_FIX3_out" ^
-  --duckdb_path "C:\Users\魏儒翌\Desktop\新建文件夹 (4)\data\ashare.duckdb" ^
-  --out_dir "C:\Users\魏儒翌\Desktop\新建文件夹\V20_P30_6_LIVE_POOL_ALL_TOP_THREE_MODEL_RERANK_fix3_out" ^
-  --mode recent ^
-  --live_predict ^
-  --live_decision_date 2026-06-02 ^
-  --live_buy_date 2026-06-03 ^
-  --live_p11_pool "C:\Users\魏儒翌\Desktop\新建文件夹 (5)\V20_P11_TRUE_TWO_STAGE_SHRINK_RECENT10_EXRIGHT_SAFE_FIX3_out\live_pool\V20_P11_TRUE_LIVE_POOL_latest_unlabeled.csv"
